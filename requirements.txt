@@ -1,0 +1,7 @@
+langchain
+langchain-openai
+langchain-community
+sqlalchemy
+python-dotenv
+psycopg2-binary
+mysql-connector-python
